@@ -1,2 +1,13 @@
 # 本地工作区内部数据，不纳入竞赛仓库
 .workbuddy/
+
+# Python 运行产物
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 可由脚本确定性再生的合成数据集（manifest 指纹随实验入库）
+datasets/
+
+# 临时冒烟输出
+experiments/_smoke*/
